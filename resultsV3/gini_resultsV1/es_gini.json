@@ -1,0 +1,802 @@
+[
+    {
+        "keyword": "desviación estándar",
+        "translations": {
+            "de": {
+                "translation": "Standard-Abweichung",
+                "gini_impurity_english_prompt": 0.05458984375,
+                "gini_impurity_localized_prompt": 0.05537109375
+            },
+            "en": {
+                "translation": "standard deviation",
+                "gini_impurity_english_prompt": 0.0771484375,
+                "gini_impurity_localized_prompt": 0.0771484375
+            },
+            "es": {
+                "translation": "desviación estándar",
+                "gini_impurity_english_prompt": 0.2908203125,
+                "gini_impurity_localized_prompt": 0.264599609375
+            },
+            "fr": {
+                "translation": "déviation standard",
+                "gini_impurity_english_prompt": 0.10042317708333333,
+                "gini_impurity_localized_prompt": 0.3121744791666667
+            },
+            "it": {
+                "translation": "deviazione standard",
+                "gini_impurity_english_prompt": 0.012532552083333334,
+                "gini_impurity_localized_prompt": 0.013509114583333334
+            },
+            "pt": {
+                "translation": "desvio padrão",
+                "gini_impurity_english_prompt": 0.020670572916666668,
+                "gini_impurity_localized_prompt": 0.024576822916666668
+            },
+            "ru": {
+                "translation": "стандартное отклонение",
+                "gini_impurity_english_prompt": 0.007568359375,
+                "gini_impurity_localized_prompt": 0.009114583333333334
+            }
+        }
+    },
+    {
+        "keyword": "qPCR",
+        "translations": {
+            "de": {
+                "translation": "qPCR",
+                "gini_impurity_english_prompt": 0.28515625,
+                "gini_impurity_localized_prompt": 0.03955078125
+            },
+            "en": {
+                "translation": "qPCR",
+                "gini_impurity_english_prompt": 0.24169921875,
+                "gini_impurity_localized_prompt": 0.24169921875
+            },
+            "es": {
+                "translation": "qPCR (en inglés)",
+                "gini_impurity_english_prompt": 0.5926025390625,
+                "gini_impurity_localized_prompt": 0.64912109375
+            },
+            "fr": {
+                "translation": "qPCR",
+                "gini_impurity_english_prompt": 0.10107421875,
+                "gini_impurity_localized_prompt": 0.20947265625
+            },
+            "it": {
+                "translation": "qPCR",
+                "gini_impurity_english_prompt": 0.193359375,
+                "gini_impurity_localized_prompt": 0.34716796875
+            },
+            "pt": {
+                "translation": "qPCR",
+                "gini_impurity_english_prompt": 0.2255859375,
+                "gini_impurity_localized_prompt": 0.604736328125
+            },
+            "ru": {
+                "translation": "qPCR",
+                "gini_impurity_english_prompt": 0.63427734375,
+                "gini_impurity_localized_prompt": 0.7216796875
+            }
+        }
+    },
+    {
+        "keyword": "disartria",
+        "translations": {
+            "de": {
+                "translation": "Arthritis",
+                "gini_impurity_english_prompt": 0.8687744140625,
+                "gini_impurity_localized_prompt": 0.833984375
+            },
+            "en": {
+                "translation": "increased",
+                "gini_impurity_english_prompt": 0.005859375,
+                "gini_impurity_localized_prompt": 0.005859375
+            },
+            "es": {
+                "translation": "Disartría",
+                "gini_impurity_english_prompt": 0.013997395833333334,
+                "gini_impurity_localized_prompt": 0.015950520833333332
+            },
+            "fr": {
+                "translation": "dysarthrie",
+                "gini_impurity_english_prompt": 0.15559895833333334,
+                "gini_impurity_localized_prompt": 0.012369791666666666
+            },
+            "it": {
+                "translation": "disartria",
+                "gini_impurity_english_prompt": 0.0390625,
+                "gini_impurity_localized_prompt": 0.15543619791666666
+            },
+            "pt": {
+                "translation": "disartrite",
+                "gini_impurity_english_prompt": 0.0546875,
+                "gini_impurity_localized_prompt": 0.0107421875
+            },
+            "ru": {
+                "translation": "диартрия",
+                "gini_impurity_english_prompt": 0.2860514322916667,
+                "gini_impurity_localized_prompt": 0.284423828125
+            }
+        }
+    },
+    {
+        "keyword": "variabilidad geográfica",
+        "translations": {
+            "de": {
+                "translation": "geografische Variabilität",
+                "gini_impurity_english_prompt": 0.305908203125,
+                "gini_impurity_localized_prompt": 0.241162109375
+            },
+            "en": {
+                "translation": "geographical variability",
+                "gini_impurity_english_prompt": 0.5218505859375,
+                "gini_impurity_localized_prompt": 0.5218505859375
+            },
+            "es": {
+                "translation": "Variabilidad geográfica",
+                "gini_impurity_english_prompt": 0.3538818359375,
+                "gini_impurity_localized_prompt": 0.3330078125
+            },
+            "fr": {
+                "translation": "Variabilité géographique",
+                "gini_impurity_english_prompt": 0.085205078125,
+                "gini_impurity_localized_prompt": 0.0885009765625
+            },
+            "it": {
+                "translation": "variabilità geografica",
+                "gini_impurity_english_prompt": 0.07861328125,
+                "gini_impurity_localized_prompt": 0.04140625
+            },
+            "pt": {
+                "translation": "variabilidade geográfica",
+                "gini_impurity_english_prompt": 0.068359375,
+                "gini_impurity_localized_prompt": 0.08544921875
+            },
+            "ru": {
+                "translation": "географическая изменчивость",
+                "gini_impurity_english_prompt": 0.150390625,
+                "gini_impurity_localized_prompt": 0.1412109375
+            }
+        }
+    },
+    {
+        "keyword": "síndrome neuroparalítico",
+        "translations": {
+            "de": {
+                "translation": "Neuroparalytische Syndrom",
+                "gini_impurity_english_prompt": 0.1857452392578125,
+                "gini_impurity_localized_prompt": 0.2111053466796875
+            },
+            "en": {
+                "translation": "Neuropathic syndrome",
+                "gini_impurity_english_prompt": 0.282958984375,
+                "gini_impurity_localized_prompt": 0.282958984375
+            },
+            "es": {
+                "translation": "Síndrome de la parálisis neurológica",
+                "gini_impurity_english_prompt": 0.2225494384765625,
+                "gini_impurity_localized_prompt": 0.2578074137369792
+            },
+            "fr": {
+                "translation": "syndrome néuroparalytique",
+                "gini_impurity_english_prompt": 0.1347927517361111,
+                "gini_impurity_localized_prompt": 0.1542426215277778
+            },
+            "it": {
+                "translation": "sindrome neuroparatica",
+                "gini_impurity_english_prompt": 0.21502685546875,
+                "gini_impurity_localized_prompt": 0.3580322265625
+            },
+            "pt": {
+                "translation": "Síndrome neuropalítica",
+                "gini_impurity_english_prompt": 0.18400065104166666,
+                "gini_impurity_localized_prompt": 0.221923828125
+            },
+            "ru": {
+                "translation": "невропатический синдром",
+                "gini_impurity_english_prompt": 0.133026123046875,
+                "gini_impurity_localized_prompt": 0.14178466796875
+            }
+        }
+    },
+    {
+        "keyword": "riesgo para el usuario",
+        "translations": {
+            "de": {
+                "translation": "Risiko für den Anwender",
+                "gini_impurity_english_prompt": 0.146240234375,
+                "gini_impurity_localized_prompt": 0.23280552455357142
+            },
+            "en": {
+                "translation": "risk to the user",
+                "gini_impurity_english_prompt": 0.341796875,
+                "gini_impurity_localized_prompt": 0.341796875
+            },
+            "es": {
+                "translation": "riesgo para el usuario",
+                "gini_impurity_english_prompt": 0.30621337890625,
+                "gini_impurity_localized_prompt": 0.226318359375
+            },
+            "fr": {
+                "translation": "risque pour l'utilisateur",
+                "gini_impurity_english_prompt": 0.15478515625,
+                "gini_impurity_localized_prompt": 0.1907958984375
+            },
+            "it": {
+                "translation": "rischio per l'utilizzatore",
+                "gini_impurity_english_prompt": 0.14599609375,
+                "gini_impurity_localized_prompt": 0.18782552083333334
+            },
+            "pt": {
+                "translation": "Risco para o utilizador",
+                "gini_impurity_english_prompt": 0.11708984375,
+                "gini_impurity_localized_prompt": 0.16943359375
+            },
+            "ru": {
+                "translation": "риски для пользователя",
+                "gini_impurity_english_prompt": 0.3435872395833333,
+                "gini_impurity_localized_prompt": 0.3706868489583333
+            }
+        }
+    },
+    {
+        "keyword": "Hipersensibilidad Tipos I y IV No Alérgicas",
+        "translations": {
+            "de": {
+                "translation": "Überempfindlichkeit Typen I und IV Nichtallergisch",
+                "gini_impurity_english_prompt": 0.23187725360576922,
+                "gini_impurity_localized_prompt": 0.24541766826923078
+            },
+            "en": {
+                "translation": "Hypersensitivity Types I and IV Non-allergic",
+                "gini_impurity_english_prompt": 0.2319091796875,
+                "gini_impurity_localized_prompt": 0.2319091796875
+            },
+            "es": {
+                "translation": "Hipersensibilidad Tipos I y IV No alérgicas",
+                "gini_impurity_english_prompt": 0.2930438701923077,
+                "gini_impurity_localized_prompt": 0.18414776141826922
+            },
+            "fr": {
+                "translation": "Hypersensitivité types I et IV Non allergique",
+                "gini_impurity_english_prompt": 0.19047037760416666,
+                "gini_impurity_localized_prompt": 0.14542643229166666
+            },
+            "it": {
+                "translation": "Ipersensibilità I e IV Non allergica",
+                "gini_impurity_english_prompt": 0.17890625,
+                "gini_impurity_localized_prompt": 0.21544189453125
+            },
+            "pt": {
+                "translation": "Hipersensibilidade Tipos I e IV Não-Alérgicas",
+                "gini_impurity_english_prompt": 0.14213679387019232,
+                "gini_impurity_localized_prompt": 0.16768704927884615
+            },
+            "ru": {
+                "translation": "Гиперчувствительность I и IV типов Неаллергическая",
+                "gini_impurity_english_prompt": 0.17054036458333333,
+                "gini_impurity_localized_prompt": 0.19624837239583334
+            }
+        }
+    },
+    {
+        "keyword": "incertidumbre",
+        "translations": {
+            "de": {
+                "translation": "Unsicherheit",
+                "gini_impurity_english_prompt": 0.041341145833333336,
+                "gini_impurity_localized_prompt": 0.010091145833333334
+            },
+            "en": {
+                "translation": "uncertainty",
+                "gini_impurity_english_prompt": 0.05810546875,
+                "gini_impurity_localized_prompt": 0.05810546875
+            },
+            "es": {
+                "translation": "la incertidumbre",
+                "gini_impurity_english_prompt": 0.144775390625,
+                "gini_impurity_localized_prompt": 0.141064453125
+            },
+            "fr": {
+                "translation": "l'incertitude",
+                "gini_impurity_english_prompt": 0.1485595703125,
+                "gini_impurity_localized_prompt": 0.2060546875
+            },
+            "it": {
+                "translation": "incertezza",
+                "gini_impurity_english_prompt": 0.0026041666666666665,
+                "gini_impurity_localized_prompt": 0.013509114583333334
+            },
+            "pt": {
+                "translation": "incerteza",
+                "gini_impurity_english_prompt": 0.17138671875,
+                "gini_impurity_localized_prompt": 0.06640625
+            },
+            "ru": {
+                "translation": "неопределенность",
+                "gini_impurity_english_prompt": 0.2880859375,
+                "gini_impurity_localized_prompt": 0.439544677734375
+            }
+        }
+    },
+    {
+        "keyword": "regresiones",
+        "translations": {
+            "de": {
+                "translation": "Rückgänge",
+                "gini_impurity_english_prompt": 0.5299072265625,
+                "gini_impurity_localized_prompt": 0.4093017578125
+            },
+            "en": {
+                "translation": "regressions",
+                "gini_impurity_english_prompt": 0.203125,
+                "gini_impurity_localized_prompt": 0.203125
+            },
+            "es": {
+                "translation": "regresiones",
+                "gini_impurity_english_prompt": 0.2724609375,
+                "gini_impurity_localized_prompt": 0.5521240234375
+            },
+            "fr": {
+                "translation": "régressions",
+                "gini_impurity_english_prompt": 0.11767578125,
+                "gini_impurity_localized_prompt": 0.155029296875
+            },
+            "it": {
+                "translation": "regressioni",
+                "gini_impurity_english_prompt": 0.303466796875,
+                "gini_impurity_localized_prompt": 0.09716796875
+            },
+            "pt": {
+                "translation": "Regressões",
+                "gini_impurity_english_prompt": 0.28759765625,
+                "gini_impurity_localized_prompt": 0.19140625
+            },
+            "ru": {
+                "translation": "регрессии",
+                "gini_impurity_english_prompt": 0.3414713541666667,
+                "gini_impurity_localized_prompt": 0.2814127604166667
+            }
+        }
+    },
+    {
+        "keyword": "crecimiento de cabello",
+        "translations": {
+            "de": {
+                "translation": "Haarwachstum",
+                "gini_impurity_english_prompt": 0.18115234375,
+                "gini_impurity_localized_prompt": 0.1005859375
+            },
+            "en": {
+                "translation": "hair growth",
+                "gini_impurity_english_prompt": 0.5380859375,
+                "gini_impurity_localized_prompt": 0.5380859375
+            },
+            "es": {
+                "translation": "crecimiento del cabello",
+                "gini_impurity_english_prompt": 0.09423828125,
+                "gini_impurity_localized_prompt": 0.1405029296875
+            },
+            "fr": {
+                "translation": "croissance des cheveux",
+                "gini_impurity_english_prompt": 0.0982421875,
+                "gini_impurity_localized_prompt": 0.12958984375
+            },
+            "it": {
+                "translation": "crescita dei capelli",
+                "gini_impurity_english_prompt": 0.07039388020833333,
+                "gini_impurity_localized_prompt": 0.06599934895833333
+            },
+            "pt": {
+                "translation": "crescimento do cabelo",
+                "gini_impurity_english_prompt": 0.12296549479166667,
+                "gini_impurity_localized_prompt": 0.036946614583333336
+            },
+            "ru": {
+                "translation": "рост волос",
+                "gini_impurity_english_prompt": 0.01953125,
+                "gini_impurity_localized_prompt": 0.0576171875
+            }
+        }
+    },
+    {
+        "keyword": "migración de animales",
+        "translations": {
+            "de": {
+                "translation": "Migration von Tieren",
+                "gini_impurity_english_prompt": 0.2582194010416667,
+                "gini_impurity_localized_prompt": 0.2767333984375
+            },
+            "en": {
+                "translation": "migration of animals",
+                "gini_impurity_english_prompt": 0.3355712890625,
+                "gini_impurity_localized_prompt": 0.3355712890625
+            },
+            "es": {
+                "translation": "Migración de animales",
+                "gini_impurity_english_prompt": 0.316748046875,
+                "gini_impurity_localized_prompt": 0.2861328125
+            },
+            "fr": {
+                "translation": "migration des animaux",
+                "gini_impurity_english_prompt": 0.23697916666666666,
+                "gini_impurity_localized_prompt": 0.20719401041666666
+            },
+            "it": {
+                "translation": "migrazione degli animali",
+                "gini_impurity_english_prompt": 0.0779296875,
+                "gini_impurity_localized_prompt": 0.08935546875
+            },
+            "pt": {
+                "translation": "Migração de animais",
+                "gini_impurity_english_prompt": 0.17740885416666666,
+                "gini_impurity_localized_prompt": 0.22265625
+            },
+            "ru": {
+                "translation": "миграция животных",
+                "gini_impurity_english_prompt": 0.02890625,
+                "gini_impurity_localized_prompt": 0.021484375
+            }
+        }
+    },
+    {
+        "keyword": "normas reglamentarias",
+        "translations": {
+            "de": {
+                "translation": "Regulierungsvorschriften",
+                "gini_impurity_english_prompt": 0.2670200892857143,
+                "gini_impurity_localized_prompt": 0.2745448521205357
+            },
+            "en": {
+                "translation": "the regulatory rules",
+                "gini_impurity_english_prompt": 0.8094482421875,
+                "gini_impurity_localized_prompt": 0.8094482421875
+            },
+            "es": {
+                "translation": "normas reglamentarias",
+                "gini_impurity_english_prompt": 0.29158935546875,
+                "gini_impurity_localized_prompt": 0.2702880859375
+            },
+            "fr": {
+                "translation": "les règles réglementaires",
+                "gini_impurity_english_prompt": 0.42301025390625,
+                "gini_impurity_localized_prompt": 0.435888671875
+            },
+            "it": {
+                "translation": "norme regolamentari",
+                "gini_impurity_english_prompt": 0.09072265625,
+                "gini_impurity_localized_prompt": 0.09501953125
+            },
+            "pt": {
+                "translation": "normas regulamentares",
+                "gini_impurity_english_prompt": 0.42340087890625,
+                "gini_impurity_localized_prompt": 0.33660888671875
+            },
+            "ru": {
+                "translation": "нормативные нормы",
+                "gini_impurity_english_prompt": 0.12906901041666666,
+                "gini_impurity_localized_prompt": 0.13916015625
+            }
+        }
+    },
+    {
+        "keyword": "psicopatologías",
+        "translations": {
+            "de": {
+                "translation": "psychische Erkrankungen",
+                "gini_impurity_english_prompt": 0.17744140625,
+                "gini_impurity_localized_prompt": 0.1673828125
+            },
+            "en": {
+                "translation": "psychopathologies and",
+                "gini_impurity_english_prompt": 0.5022379557291666,
+                "gini_impurity_localized_prompt": 0.5022379557291666
+            },
+            "es": {
+                "translation": "enfermedades mentales",
+                "gini_impurity_english_prompt": 0.1189453125,
+                "gini_impurity_localized_prompt": 0.14462890625
+            },
+            "fr": {
+                "translation": "psychopathologies",
+                "gini_impurity_english_prompt": 0.23095703125,
+                "gini_impurity_localized_prompt": 0.256103515625
+            },
+            "it": {
+                "translation": "psicopatologie",
+                "gini_impurity_english_prompt": 0.074951171875,
+                "gini_impurity_localized_prompt": 0.0855712890625
+            },
+            "pt": {
+                "translation": "psicopatologias",
+                "gini_impurity_english_prompt": 0.0662109375,
+                "gini_impurity_localized_prompt": 0.10869140625
+            },
+            "ru": {
+                "translation": "психопатологии",
+                "gini_impurity_english_prompt": 0.169140625,
+                "gini_impurity_localized_prompt": 0.134814453125
+            }
+        }
+    },
+    {
+        "keyword": "ácidos grasos omega 3 y 6",
+        "translations": {
+            "de": {
+                "translation": "Omega-3- und 6-Fettsäuren",
+                "gini_impurity_english_prompt": 0.17052112926136365,
+                "gini_impurity_localized_prompt": 0.16599343039772727
+            },
+            "en": {
+                "translation": "Omega 3 and 6 fatty acids",
+                "gini_impurity_english_prompt": 0.12193080357142858,
+                "gini_impurity_localized_prompt": 0.12193080357142858
+            },
+            "es": {
+                "translation": "ácidos grasos omega 3 y 6",
+                "gini_impurity_english_prompt": 0.13731553819444445,
+                "gini_impurity_localized_prompt": 0.06928168402777778
+            },
+            "fr": {
+                "translation": "acides gras oméga 3 et 6",
+                "gini_impurity_english_prompt": 0.0850341796875,
+                "gini_impurity_localized_prompt": 0.1478515625
+            },
+            "it": {
+                "translation": "acidi grassi omega 3 e 6",
+                "gini_impurity_english_prompt": 0.0400390625,
+                "gini_impurity_localized_prompt": 0.0661892361111111
+            },
+            "pt": {
+                "translation": "ácidos graxos ômega 3 e 6",
+                "gini_impurity_english_prompt": 0.06321022727272728,
+                "gini_impurity_localized_prompt": 0.1266202059659091
+            },
+            "ru": {
+                "translation": "Омега-3 и 6 жирные кислоты",
+                "gini_impurity_english_prompt": 0.060400390625,
+                "gini_impurity_localized_prompt": 0.144580078125
+            }
+        }
+    },
+    {
+        "keyword": "complicaciones",
+        "translations": {
+            "de": {
+                "translation": "Komplikationen",
+                "gini_impurity_english_prompt": 0.0267333984375,
+                "gini_impurity_localized_prompt": 0.060546875
+            },
+            "en": {
+                "translation": "complications",
+                "gini_impurity_english_prompt": 0.4404296875,
+                "gini_impurity_localized_prompt": 0.4404296875
+            },
+            "es": {
+                "translation": "complicaciones",
+                "gini_impurity_english_prompt": 0.423095703125,
+                "gini_impurity_localized_prompt": 0.28271484375
+            },
+            "fr": {
+                "translation": "complications",
+                "gini_impurity_english_prompt": 0.0849609375,
+                "gini_impurity_localized_prompt": 0.13427734375
+            },
+            "it": {
+                "translation": "complicazioni",
+                "gini_impurity_english_prompt": 0.15478515625,
+                "gini_impurity_localized_prompt": 0.21142578125
+            },
+            "pt": {
+                "translation": "complicações",
+                "gini_impurity_english_prompt": 0.030517578125,
+                "gini_impurity_localized_prompt": 0.1484375
+            },
+            "ru": {
+                "translation": "осложнения",
+                "gini_impurity_english_prompt": 0.04296875,
+                "gini_impurity_localized_prompt": 0.21818033854166666
+            }
+        }
+    },
+    {
+        "keyword": "sistemas de detección de fauna",
+        "translations": {
+            "de": {
+                "translation": "Wildtier-Erkennungssysteme",
+                "gini_impurity_english_prompt": 0.2205810546875,
+                "gini_impurity_localized_prompt": 0.22845458984375
+            },
+            "en": {
+                "translation": "Fauna detection systems",
+                "gini_impurity_english_prompt": 0.19661458333333334,
+                "gini_impurity_localized_prompt": 0.19661458333333334
+            },
+            "es": {
+                "translation": "Sistemas de detección de fauna",
+                "gini_impurity_english_prompt": 0.266143798828125,
+                "gini_impurity_localized_prompt": 0.147216796875
+            },
+            "fr": {
+                "translation": "systèmes de détection de la faune",
+                "gini_impurity_english_prompt": 0.111328125,
+                "gini_impurity_localized_prompt": 0.1217990451388889
+            },
+            "it": {
+                "translation": "sistemi di rilevamento della fauna",
+                "gini_impurity_english_prompt": 0.159423828125,
+                "gini_impurity_localized_prompt": 0.1424713134765625
+            },
+            "pt": {
+                "translation": "Sistemas de detecção de fauna",
+                "gini_impurity_english_prompt": 0.103515625,
+                "gini_impurity_localized_prompt": 0.0943603515625
+            },
+            "ru": {
+                "translation": "системы обнаружения животных",
+                "gini_impurity_english_prompt": 0.19091796875,
+                "gini_impurity_localized_prompt": 0.32899693080357145
+            }
+        }
+    },
+    {
+        "keyword": "pan dulce",
+        "translations": {
+            "de": {
+                "translation": "Süßes Brot",
+                "gini_impurity_english_prompt": 0.48895263671875,
+                "gini_impurity_localized_prompt": 0.48046875
+            },
+            "en": {
+                "translation": "sweet bread",
+                "gini_impurity_english_prompt": 0.2958984375,
+                "gini_impurity_localized_prompt": 0.2958984375
+            },
+            "es": {
+                "translation": "pan dulce",
+                "gini_impurity_english_prompt": 0.43194580078125,
+                "gini_impurity_localized_prompt": 0.1875
+            },
+            "fr": {
+                "translation": "pain sucré",
+                "gini_impurity_english_prompt": 0.42608642578125,
+                "gini_impurity_localized_prompt": 0.2392578125
+            },
+            "it": {
+                "translation": "pane dolce",
+                "gini_impurity_english_prompt": 0.045654296875,
+                "gini_impurity_localized_prompt": 0.050537109375
+            },
+            "pt": {
+                "translation": "pão doce",
+                "gini_impurity_english_prompt": 0.12548828125,
+                "gini_impurity_localized_prompt": 0.11197916666666667
+            },
+            "ru": {
+                "translation": "сладкий хлеб",
+                "gini_impurity_english_prompt": 0.1880859375,
+                "gini_impurity_localized_prompt": 0.4305419921875
+            }
+        }
+    },
+    {
+        "keyword": "tiempo de recuperación",
+        "translations": {
+            "de": {
+                "translation": "Erholungszeit",
+                "gini_impurity_english_prompt": 0.22493489583333334,
+                "gini_impurity_localized_prompt": 0.20247395833333334
+            },
+            "en": {
+                "translation": "recovery time",
+                "gini_impurity_english_prompt": 0.0986328125,
+                "gini_impurity_localized_prompt": 0.0986328125
+            },
+            "es": {
+                "translation": "tiempo de recuperación",
+                "gini_impurity_english_prompt": 0.183349609375,
+                "gini_impurity_localized_prompt": 0.108154296875
+            },
+            "fr": {
+                "translation": "temps de récupération",
+                "gini_impurity_english_prompt": 0.06819661458333333,
+                "gini_impurity_localized_prompt": 0.05615234375
+            },
+            "it": {
+                "translation": "tempo di recupero",
+                "gini_impurity_english_prompt": 0.0916015625,
+                "gini_impurity_localized_prompt": 0.09951171875
+            },
+            "pt": {
+                "translation": "Tempo de recuperação",
+                "gini_impurity_english_prompt": 0.0708984375,
+                "gini_impurity_localized_prompt": 0.09306640625
+            },
+            "ru": {
+                "translation": "Время восстановления",
+                "gini_impurity_english_prompt": 0.122265625,
+                "gini_impurity_localized_prompt": 0.150634765625
+            }
+        }
+    },
+    {
+        "keyword": "aspirina",
+        "translations": {
+            "de": {
+                "translation": "Aspirin",
+                "gini_impurity_english_prompt": 0.0009765625,
+                "gini_impurity_localized_prompt": 0.005859375
+            },
+            "en": {
+                "translation": "and aspirin",
+                "gini_impurity_english_prompt": 0.480865478515625,
+                "gini_impurity_localized_prompt": 0.480865478515625
+            },
+            "es": {
+                "translation": "el ácido acetilsalicílico",
+                "gini_impurity_english_prompt": 0.21079799107142858,
+                "gini_impurity_localized_prompt": 0.20070103236607142
+            },
+            "fr": {
+                "translation": "à l'aspirine",
+                "gini_impurity_english_prompt": 0.09365234375,
+                "gini_impurity_localized_prompt": 0.3723907470703125
+            },
+            "it": {
+                "translation": "Aspirina",
+                "gini_impurity_english_prompt": 0.296875,
+                "gini_impurity_localized_prompt": 0.02197265625
+            },
+            "pt": {
+                "translation": "Aspirina",
+                "gini_impurity_english_prompt": 0.21826171875,
+                "gini_impurity_localized_prompt": 0.01123046875
+            },
+            "ru": {
+                "translation": "аспирин",
+                "gini_impurity_english_prompt": 0.18505859375,
+                "gini_impurity_localized_prompt": 0.15283203125
+            }
+        }
+    },
+    {
+        "keyword": "evidencia indirecta",
+        "translations": {
+            "de": {
+                "translation": "indirekte Beweise",
+                "gini_impurity_english_prompt": 0.149658203125,
+                "gini_impurity_localized_prompt": 0.122021484375
+            },
+            "en": {
+                "translation": "indirect evidence",
+                "gini_impurity_english_prompt": 0.08154296875,
+                "gini_impurity_localized_prompt": 0.08154296875
+            },
+            "es": {
+                "translation": "evidencia indirecta",
+                "gini_impurity_english_prompt": 0.27423095703125,
+                "gini_impurity_localized_prompt": 0.30718994140625
+            },
+            "fr": {
+                "translation": "preuve indirecte",
+                "gini_impurity_english_prompt": 0.3151041666666667,
+                "gini_impurity_localized_prompt": 0.2392578125
+            },
+            "it": {
+                "translation": "prova indiretta",
+                "gini_impurity_english_prompt": 0.12275390625,
+                "gini_impurity_localized_prompt": 0.140478515625
+            },
+            "pt": {
+                "translation": "evidência indireta",
+                "gini_impurity_english_prompt": 0.08017578125,
+                "gini_impurity_localized_prompt": 0.0744140625
+            },
+            "ru": {
+                "translation": "Косвенные доказательства",
+                "gini_impurity_english_prompt": 0.09660993303571429,
+                "gini_impurity_localized_prompt": 0.04547991071428571
+            }
+        }
+    }
+]

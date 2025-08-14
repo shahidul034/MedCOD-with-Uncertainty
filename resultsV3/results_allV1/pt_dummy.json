@@ -1,0 +1,822 @@
+[
+    {
+        "keyword": "tratamento incruento",
+        "translations": {
+            "de": {
+                "translation": "Blutlose Behandlung",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 5.7734375,
+                "perplexity_localized_prompt": 2.76953125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.73974609375,
+                "gini_confidence_localized_prompt": 0.703125
+            },
+            "en": {
+                "translation": "bloodless treatment",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 2.45703125,
+                "perplexity_localized_prompt": 19.8125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.58349609375,
+                "gini_confidence_localized_prompt": 0.453125
+            },
+            "es": {
+                "translation": "tratamiento sin sangre",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 10.1796875,
+                "perplexity_localized_prompt": 5.04296875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.395751953125,
+                "gini_confidence_localized_prompt": 0.53125
+            },
+            "fr": {
+                "translation": "traitement sans effusion de sang",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 5.29296875,
+                "perplexity_localized_prompt": 4.83984375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.46923828125,
+                "gini_confidence_localized_prompt": 0.7177734375
+            },
+            "it": {
+                "translation": "trattamento incruento",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 6.234375,
+                "perplexity_localized_prompt": 17.484375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.654296875,
+                "gini_confidence_localized_prompt": 0.6787109375
+            },
+            "pt": {
+                "translation": "Tratamento sem sangue",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 9.984375,
+                "perplexity_localized_prompt": 3.5,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.53173828125,
+                "gini_confidence_localized_prompt": 0.63525390625
+            },
+            "ru": {
+                "translation": "безкровное лечение",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 5.94140625,
+                "perplexity_localized_prompt": 4.23828125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.46044921875,
+                "gini_confidence_localized_prompt": 0.57958984375
+            }
+        }
+    },
+    {
+        "keyword": "jejum",
+        "translations": {
+            "de": {
+                "translation": "Fasten",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 13.3515625,
+                "perplexity_localized_prompt": 49.71875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.61328125,
+                "gini_confidence_localized_prompt": 0.619140625
+            },
+            "en": {
+                "translation": "fasting",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 9.0546875,
+                "perplexity_localized_prompt": 331.75,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.047760009765625,
+                "gini_confidence_localized_prompt": 0.1748046875
+            },
+            "es": {
+                "translation": "el ayuno",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 41.875,
+                "perplexity_localized_prompt": 18.765625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.51806640625,
+                "gini_confidence_localized_prompt": 0.57763671875
+            },
+            "fr": {
+                "translation": "Jeûne",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 13.25,
+                "perplexity_localized_prompt": 2.609375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.458984375,
+                "gini_confidence_localized_prompt": 0.65478515625
+            },
+            "it": {
+                "translation": "digiuno",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 72.3125,
+                "perplexity_localized_prompt": 18.359375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.62890625,
+                "gini_confidence_localized_prompt": 0.2210693359375
+            },
+            "pt": {
+                "translation": "Jejum",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 8.359375,
+                "perplexity_localized_prompt": 3.23046875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.6904296875,
+                "gini_confidence_localized_prompt": 0.69921875
+            },
+            "ru": {
+                "translation": "пост",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 6.66796875,
+                "perplexity_localized_prompt": 23.390625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.65283203125,
+                "gini_confidence_localized_prompt": 0.472900390625
+            }
+        }
+    },
+    {
+        "keyword": "bebidas açucaradas não alcoólicas",
+        "translations": {
+            "de": {
+                "translation": "Zuckergetränke ohne Alkohol",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 4.12109375,
+                "perplexity_localized_prompt": 2.5859375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.82763671875,
+                "gini_confidence_localized_prompt": 0.76171875
+            },
+            "en": {
+                "translation": "sugar-sweetened non-alcoholic beverages",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 2.02734375,
+                "perplexity_localized_prompt": 3.55859375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.640625,
+                "gini_confidence_localized_prompt": 0.8115234375
+            },
+            "es": {
+                "translation": "Bebidas azucaradas sin alcohol",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 3.095703125,
+                "perplexity_localized_prompt": 1.8330078125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.83447265625,
+                "gini_confidence_localized_prompt": 0.75
+            },
+            "fr": {
+                "translation": "autres boissons sucrées non alcoolisées",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 4.234375,
+                "perplexity_localized_prompt": 2.517578125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.85400390625,
+                "gini_confidence_localized_prompt": 0.85400390625
+            },
+            "it": {
+                "translation": "bevande zuccherate non alcoliche",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.6171875,
+                "perplexity_localized_prompt": 2.796875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.845703125,
+                "gini_confidence_localized_prompt": 0.849609375
+            },
+            "pt": {
+                "translation": "Bebidas açucaradas não alcoólicas",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 2.119140625,
+                "perplexity_localized_prompt": 1.677734375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.8818359375,
+                "gini_confidence_localized_prompt": 0.85498046875
+            },
+            "ru": {
+                "translation": "сладкие безалкогольные напитки",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.3505859375,
+                "perplexity_localized_prompt": 1.6142578125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.89697265625,
+                "gini_confidence_localized_prompt": 0.90869140625
+            }
+        }
+    },
+    {
+        "keyword": "morfologia celular",
+        "translations": {
+            "de": {
+                "translation": "Zellmorphologie",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 4.765625,
+                "perplexity_localized_prompt": 4.73046875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.7060546875,
+                "gini_confidence_localized_prompt": 0.42578125
+            },
+            "en": {
+                "translation": "cell morphology",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 5.8046875,
+                "perplexity_localized_prompt": 53.96875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.27099609375,
+                "gini_confidence_localized_prompt": 0.1522216796875
+            },
+            "es": {
+                "translation": "Morfología celular",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 10.546875,
+                "perplexity_localized_prompt": 3.123046875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.5751953125,
+                "gini_confidence_localized_prompt": 0.62744140625
+            },
+            "fr": {
+                "translation": "morphologie cellulaire",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 2.626953125,
+                "perplexity_localized_prompt": 3.8828125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.7861328125,
+                "gini_confidence_localized_prompt": 0.456787109375
+            },
+            "it": {
+                "translation": "Morfologia cellulare",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 5.1171875,
+                "perplexity_localized_prompt": 2.0234375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.74609375,
+                "gini_confidence_localized_prompt": 0.77587890625
+            },
+            "pt": {
+                "translation": "Morfologia celular",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 10.0234375,
+                "perplexity_localized_prompt": 2.884765625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.6640625,
+                "gini_confidence_localized_prompt": 0.70556640625
+            },
+            "ru": {
+                "translation": "клеточная морфология",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.271484375,
+                "perplexity_localized_prompt": 2.373046875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.869140625,
+                "gini_confidence_localized_prompt": 0.8486328125
+            }
+        }
+    },
+    {
+        "keyword": "processo supracondilar",
+        "translations": {
+            "de": {
+                "translation": "Überschneidung",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 31.78125,
+                "perplexity_localized_prompt": 3.943359375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.51318359375,
+                "gini_confidence_localized_prompt": 0.86865234375
+            },
+            "en": {
+                "translation": "The above-mentioned process",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 40.40625,
+                "perplexity_localized_prompt": 3.76953125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.29638671875,
+                "gini_confidence_localized_prompt": 0.70166015625
+            },
+            "es": {
+                "translation": "Proceso de las superconductores",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 469.75,
+                "perplexity_localized_prompt": 3.400390625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.47216796875,
+                "gini_confidence_localized_prompt": 0.77587890625
+            },
+            "fr": {
+                "translation": "Procédé supracondicional",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 190.625,
+                "perplexity_localized_prompt": 4.21484375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.61572265625,
+                "gini_confidence_localized_prompt": 0.64501953125
+            },
+            "it": {
+                "translation": "processo supracondilari",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 68.1875,
+                "perplexity_localized_prompt": 17.9375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.58447265625,
+                "gini_confidence_localized_prompt": 0.60302734375
+            },
+            "pt": {
+                "translation": "processo supracondicional",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 176.875,
+                "perplexity_localized_prompt": 35.125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.451416015625,
+                "gini_confidence_localized_prompt": 0.31591796875
+            },
+            "ru": {
+                "translation": "Процесс надкондилярный",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 18.328125,
+                "perplexity_localized_prompt": 4.51953125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.72412109375,
+                "gini_confidence_localized_prompt": 0.82958984375
+            }
+        }
+    },
+    {
+        "keyword": "sistema fonológico",
+        "translations": {
+            "de": {
+                "translation": "Phonologische Systematik",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 8.0078125,
+                "perplexity_localized_prompt": 6.171875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.50927734375,
+                "gini_confidence_localized_prompt": 0.54345703125
+            },
+            "en": {
+                "translation": "phonological system",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.4521484375,
+                "perplexity_localized_prompt": 5.671875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.61083984375,
+                "gini_confidence_localized_prompt": 0.513671875
+            },
+            "es": {
+                "translation": "sistema fonológico",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 177.625,
+                "perplexity_localized_prompt": 3.119140625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.482421875,
+                "gini_confidence_localized_prompt": 0.50927734375
+            },
+            "fr": {
+                "translation": "système phonologique",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 8.7890625,
+                "perplexity_localized_prompt": 20.171875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.7265625,
+                "gini_confidence_localized_prompt": 0.256103515625
+            },
+            "it": {
+                "translation": "sistema fonologico",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 5.87890625,
+                "perplexity_localized_prompt": 2.39453125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.6748046875,
+                "gini_confidence_localized_prompt": 0.69970703125
+            },
+            "pt": {
+                "translation": "Sistema fonológico",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 16.953125,
+                "perplexity_localized_prompt": 2.927734375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.58544921875,
+                "gini_confidence_localized_prompt": 0.5205078125
+            },
+            "ru": {
+                "translation": "фонологическая система",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.4619140625,
+                "perplexity_localized_prompt": 6.8671875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.60009765625,
+                "gini_confidence_localized_prompt": 0.5068359375
+            }
+        }
+    },
+    {
+        "keyword": "ansiolítico",
+        "translations": {
+            "de": {
+                "translation": "Angstlösende",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 93.25,
+                "perplexity_localized_prompt": 4.1640625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.339111328125,
+                "gini_confidence_localized_prompt": 0.482421875
+            },
+            "en": {
+                "translation": "anxiolytic",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.708984375,
+                "perplexity_localized_prompt": 2.791015625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.720703125,
+                "gini_confidence_localized_prompt": 0.52294921875
+            },
+            "es": {
+                "translation": "antianxiedad",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 43.1875,
+                "perplexity_localized_prompt": 3.619140625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.65673828125,
+                "gini_confidence_localized_prompt": 0.437255859375
+            },
+            "fr": {
+                "translation": "anxiolytique",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 2.1875,
+                "perplexity_localized_prompt": 4.4765625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.7041015625,
+                "gini_confidence_localized_prompt": 0.50146484375
+            },
+            "it": {
+                "translation": "anti-ansia",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 24.09375,
+                "perplexity_localized_prompt": 5.12890625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.5263671875,
+                "gini_confidence_localized_prompt": 0.548828125
+            },
+            "pt": {
+                "translation": "anti-anxiético",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 118.3125,
+                "perplexity_localized_prompt": 22.9375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.669921875,
+                "gini_confidence_localized_prompt": 0.32958984375
+            },
+            "ru": {
+                "translation": "антианксиотик",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 10.359375,
+                "perplexity_localized_prompt": 3.611328125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.45068359375,
+                "gini_confidence_localized_prompt": 0.7314453125
+            }
+        }
+    },
+    {
+        "keyword": "preconceito antinegro",
+        "translations": {
+            "de": {
+                "translation": "Anti-Schwarzen-Voreingenommenheit",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 17.765625,
+                "perplexity_localized_prompt": 1.474609375,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.6455078125,
+                "gini_confidence_localized_prompt": 0.80224609375
+            },
+            "en": {
+                "translation": "Anti-black prejudice is a thing of the past.",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 20.125,
+                "perplexity_localized_prompt": 2.060546875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.383544921875,
+                "gini_confidence_localized_prompt": 0.8291015625
+            },
+            "es": {
+                "translation": "Prejuicio contra el negro",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 6.46875,
+                "perplexity_localized_prompt": 2.056640625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.552734375,
+                "gini_confidence_localized_prompt": 0.70947265625
+            },
+            "fr": {
+                "translation": "Le préjugé anti-noir",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 4.59765625,
+                "perplexity_localized_prompt": 3.71875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.62060546875,
+                "gini_confidence_localized_prompt": 0.65380859375
+            },
+            "it": {
+                "translation": "Pregiudizio contro i neri.",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 5.30078125,
+                "perplexity_localized_prompt": 3.814453125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.61474609375,
+                "gini_confidence_localized_prompt": 0.72509765625
+            },
+            "pt": {
+                "translation": "Preconceito contra os negros",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 12.546875,
+                "perplexity_localized_prompt": 2.8828125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.69921875,
+                "gini_confidence_localized_prompt": 0.70654296875
+            },
+            "ru": {
+                "translation": "антинегритянский предубеждение",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 2.796875,
+                "perplexity_localized_prompt": 2.91015625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.6953125,
+                "gini_confidence_localized_prompt": 0.80712890625
+            }
+        }
+    },
+    {
+        "keyword": "quimiocinas",
+        "translations": {
+            "de": {
+                "translation": "Chemokine",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 8.703125,
+                "perplexity_localized_prompt": 5.5703125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.401123046875,
+                "gini_confidence_localized_prompt": 0.45556640625
+            },
+            "en": {
+                "translation": "Other, including mixtures of natural or artificial abrasives",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 176.25,
+                "perplexity_localized_prompt": 1.7265625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.31787109375,
+                "gini_confidence_localized_prompt": 0.91748046875
+            },
+            "es": {
+                "translation": "otras sustancias",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 417.75,
+                "perplexity_localized_prompt": 14.7265625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.422119140625,
+                "gini_confidence_localized_prompt": 0.5869140625
+            },
+            "fr": {
+                "translation": "autres acides aminés",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 60.1875,
+                "perplexity_localized_prompt": 4.8046875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.64306640625,
+                "gini_confidence_localized_prompt": 0.791015625
+            },
+            "it": {
+                "translation": "altri prodotti chimici",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 96.1875,
+                "perplexity_localized_prompt": 7.7421875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.407958984375,
+                "gini_confidence_localized_prompt": 0.7568359375
+            },
+            "pt": {
+                "translation": "Quimiocinas",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 6.265625,
+                "perplexity_localized_prompt": 2.509765625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.5068359375,
+                "gini_confidence_localized_prompt": 0.5029296875
+            },
+            "ru": {
+                "translation": "химиокиси",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 268.75,
+                "perplexity_localized_prompt": 4.59765625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.7109375,
+                "gini_confidence_localized_prompt": 0.461669921875
+            }
+        }
+    },
+    {
+        "keyword": "escore ruim",
+        "translations": {
+            "de": {
+                "translation": "schlechte Punktzahl",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 4.28125,
+                "perplexity_localized_prompt": 16.453125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.6650390625,
+                "gini_confidence_localized_prompt": 0.489013671875
+            },
+            "en": {
+                "translation": "poor score",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 6.7421875,
+                "perplexity_localized_prompt": 1476.0,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.343994140625,
+                "gini_confidence_localized_prompt": 0.4111328125
+            },
+            "es": {
+                "translation": "Es muy mala",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 252.5,
+                "perplexity_localized_prompt": 8.1015625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.66650390625,
+                "gini_confidence_localized_prompt": 0.55810546875
+            },
+            "fr": {
+                "translation": "mauvais score",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 8.0390625,
+                "perplexity_localized_prompt": 52.1875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.55078125,
+                "gini_confidence_localized_prompt": 0.332275390625
+            },
+            "it": {
+                "translation": "cattivo punteggio",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.6982421875,
+                "perplexity_localized_prompt": 3.53125,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.87158203125,
+                "gini_confidence_localized_prompt": 0.70361328125
+            },
+            "pt": {
+                "translation": "má pontuação",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 681.0,
+                "perplexity_localized_prompt": 23.296875,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.7548828125,
+                "gini_confidence_localized_prompt": 0.41943359375
+            },
+            "ru": {
+                "translation": "плохая оценка",
+                "kl_divergence_english_prompt": -Infinity,
+                "kl_divergence_localized_prompt": -Infinity,
+                "perplexity_english_prompt": 1.9599609375,
+                "perplexity_localized_prompt": 3.37890625,
+                "neg_entropy_english_prompt": NaN,
+                "neg_entropy_localized_prompt": NaN,
+                "gini_confidence_english_prompt": 0.7578125,
+                "gini_confidence_localized_prompt": 0.794921875
+            }
+        }
+    }
+]

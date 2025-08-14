@@ -1,0 +1,402 @@
+[
+    {
+        "keyword": "tratamento incruento",
+        "translations": {
+            "de": {
+                "translation": "Blutlose Behandlung",
+                "gini_impurity_english_prompt": 0.190673828125,
+                "gini_impurity_localized_prompt": 0.30068359375
+            },
+            "en": {
+                "translation": "bloodless treatment",
+                "gini_impurity_english_prompt": 0.1259765625,
+                "gini_impurity_localized_prompt": 0.1259765625
+            },
+            "es": {
+                "translation": "tratamiento sin sangre",
+                "gini_impurity_english_prompt": 0.3531982421875,
+                "gini_impurity_localized_prompt": 0.3597412109375
+            },
+            "fr": {
+                "translation": "traitement sans effusion de sang",
+                "gini_impurity_english_prompt": 0.3343760172526042,
+                "gini_impurity_localized_prompt": 0.2564697265625
+            },
+            "it": {
+                "translation": "trattamento incruento",
+                "gini_impurity_english_prompt": 0.1686767578125,
+                "gini_impurity_localized_prompt": 0.05791015625
+            },
+            "pt": {
+                "translation": "Tratamento sem sangue",
+                "gini_impurity_english_prompt": 0.4985107421875,
+                "gini_impurity_localized_prompt": 0.446630859375
+            },
+            "ru": {
+                "translation": "безкровное лечение",
+                "gini_impurity_english_prompt": 0.556884765625,
+                "gini_impurity_localized_prompt": 0.5511474609375
+            }
+        }
+    },
+    {
+        "keyword": "jejum",
+        "translations": {
+            "de": {
+                "translation": "Fasten",
+                "gini_impurity_english_prompt": 0.0224609375,
+                "gini_impurity_localized_prompt": 0.0068359375
+            },
+            "en": {
+                "translation": "fasting",
+                "gini_impurity_english_prompt": 0.55615234375,
+                "gini_impurity_localized_prompt": 0.55615234375
+            },
+            "es": {
+                "translation": "el ayuno",
+                "gini_impurity_english_prompt": 0.121826171875,
+                "gini_impurity_localized_prompt": 0.4105224609375
+            },
+            "fr": {
+                "translation": "Jeûne",
+                "gini_impurity_english_prompt": 0.2694091796875,
+                "gini_impurity_localized_prompt": 0.4443359375
+            },
+            "it": {
+                "translation": "digiuno",
+                "gini_impurity_english_prompt": 0.592926025390625,
+                "gini_impurity_localized_prompt": 0.23779296875
+            },
+            "pt": {
+                "translation": "Jejum",
+                "gini_impurity_english_prompt": 0.387939453125,
+                "gini_impurity_localized_prompt": 0.3629150390625
+            },
+            "ru": {
+                "translation": "пост",
+                "gini_impurity_english_prompt": 0.03955078125,
+                "gini_impurity_localized_prompt": 0.265625
+            }
+        }
+    },
+    {
+        "keyword": "bebidas açucaradas não alcoólicas",
+        "translations": {
+            "de": {
+                "translation": "Zuckergetränke ohne Alkohol",
+                "gini_impurity_english_prompt": 0.1751166449652778,
+                "gini_impurity_localized_prompt": 0.18321397569444445
+            },
+            "en": {
+                "translation": "sugar-sweetened non-alcoholic beverages",
+                "gini_impurity_english_prompt": 0.256317138671875,
+                "gini_impurity_localized_prompt": 0.256317138671875
+            },
+            "es": {
+                "translation": "Bebidas azucaradas sin alcohol",
+                "gini_impurity_english_prompt": 0.133270263671875,
+                "gini_impurity_localized_prompt": 0.1373291015625
+            },
+            "fr": {
+                "translation": "autres boissons sucrées non alcoolisées",
+                "gini_impurity_english_prompt": 0.07177734375,
+                "gini_impurity_localized_prompt": 0.08154296875
+            },
+            "it": {
+                "translation": "bevande zuccherate non alcoliche",
+                "gini_impurity_english_prompt": 0.0732421875,
+                "gini_impurity_localized_prompt": 0.075244140625
+            },
+            "pt": {
+                "translation": "Bebidas açucaradas não alcoólicas",
+                "gini_impurity_english_prompt": 0.1278409090909091,
+                "gini_impurity_localized_prompt": 0.15087890625
+            },
+            "ru": {
+                "translation": "сладкие безалкогольные напитки",
+                "gini_impurity_english_prompt": 0.04319069602272727,
+                "gini_impurity_localized_prompt": 0.11712091619318182
+            }
+        }
+    },
+    {
+        "keyword": "morfologia celular",
+        "translations": {
+            "de": {
+                "translation": "Zellmorphologie",
+                "gini_impurity_english_prompt": 0.15364583333333334,
+                "gini_impurity_localized_prompt": 0.21484375
+            },
+            "en": {
+                "translation": "cell morphology",
+                "gini_impurity_english_prompt": 0.67529296875,
+                "gini_impurity_localized_prompt": 0.67529296875
+            },
+            "es": {
+                "translation": "Morfología celular",
+                "gini_impurity_english_prompt": 0.4346516927083333,
+                "gini_impurity_localized_prompt": 0.20491536458333334
+            },
+            "fr": {
+                "translation": "morphologie cellulaire",
+                "gini_impurity_english_prompt": 0.12581380208333334,
+                "gini_impurity_localized_prompt": 0.029947916666666668
+            },
+            "it": {
+                "translation": "Morfologia cellulare",
+                "gini_impurity_english_prompt": 0.0948486328125,
+                "gini_impurity_localized_prompt": 0.1080322265625
+            },
+            "pt": {
+                "translation": "Morfologia celular",
+                "gini_impurity_english_prompt": 0.404541015625,
+                "gini_impurity_localized_prompt": 0.21256510416666666
+            },
+            "ru": {
+                "translation": "клеточная морфология",
+                "gini_impurity_english_prompt": 0.03501674107142857,
+                "gini_impurity_localized_prompt": 0.01611328125
+            }
+        }
+    },
+    {
+        "keyword": "processo supracondilar",
+        "translations": {
+            "de": {
+                "translation": "Überschneidung",
+                "gini_impurity_english_prompt": 0.49873046875,
+                "gini_impurity_localized_prompt": 0.409765625
+            },
+            "en": {
+                "translation": "The above-mentioned process",
+                "gini_impurity_english_prompt": 0.626251220703125,
+                "gini_impurity_localized_prompt": 0.626251220703125
+            },
+            "es": {
+                "translation": "Proceso de las superconductores",
+                "gini_impurity_english_prompt": 0.5240681966145834,
+                "gini_impurity_localized_prompt": 0.5167770385742188
+            },
+            "fr": {
+                "translation": "Procédé supracondicional",
+                "gini_impurity_english_prompt": 0.26328125,
+                "gini_impurity_localized_prompt": 0.32275390625
+            },
+            "it": {
+                "translation": "processo supracondilari",
+                "gini_impurity_english_prompt": 0.273046875,
+                "gini_impurity_localized_prompt": 0.3304931640625
+            },
+            "pt": {
+                "translation": "processo supracondicional",
+                "gini_impurity_english_prompt": 0.4642333984375,
+                "gini_impurity_localized_prompt": 0.418060302734375
+            },
+            "ru": {
+                "translation": "Процесс надкондилярный",
+                "gini_impurity_english_prompt": 0.20731026785714285,
+                "gini_impurity_localized_prompt": 0.34519740513392855
+            }
+        }
+    },
+    {
+        "keyword": "sistema fonológico",
+        "translations": {
+            "de": {
+                "translation": "Phonologische Systematik",
+                "gini_impurity_english_prompt": 0.4221598307291667,
+                "gini_impurity_localized_prompt": 0.3984781901041667
+            },
+            "en": {
+                "translation": "phonological system",
+                "gini_impurity_english_prompt": 0.24365234375,
+                "gini_impurity_localized_prompt": 0.24365234375
+            },
+            "es": {
+                "translation": "sistema fonológico",
+                "gini_impurity_english_prompt": 0.4697265625,
+                "gini_impurity_localized_prompt": 0.3727620442708333
+            },
+            "fr": {
+                "translation": "système phonologique",
+                "gini_impurity_english_prompt": 0.0814453125,
+                "gini_impurity_localized_prompt": 0.132373046875
+            },
+            "it": {
+                "translation": "sistema fonologico",
+                "gini_impurity_english_prompt": 0.131591796875,
+                "gini_impurity_localized_prompt": 0.2425537109375
+            },
+            "pt": {
+                "translation": "Sistema fonológico",
+                "gini_impurity_english_prompt": 0.20760091145833334,
+                "gini_impurity_localized_prompt": 0.32275390625
+            },
+            "ru": {
+                "translation": "фонологическая система",
+                "gini_impurity_english_prompt": 0.18050130208333334,
+                "gini_impurity_localized_prompt": 0.2911783854166667
+            }
+        }
+    },
+    {
+        "keyword": "ansiolítico",
+        "translations": {
+            "de": {
+                "translation": "Angstlösende",
+                "gini_impurity_english_prompt": 0.5223464965820312,
+                "gini_impurity_localized_prompt": 0.5224151611328125
+            },
+            "en": {
+                "translation": "anxiolytic",
+                "gini_impurity_english_prompt": 0.06787109375,
+                "gini_impurity_localized_prompt": 0.06787109375
+            },
+            "es": {
+                "translation": "antianxiedad",
+                "gini_impurity_english_prompt": 0.19099934895833334,
+                "gini_impurity_localized_prompt": 0.4619954427083333
+            },
+            "fr": {
+                "translation": "anxiolytique",
+                "gini_impurity_english_prompt": 0.1097412109375,
+                "gini_impurity_localized_prompt": 0.0635986328125
+            },
+            "it": {
+                "translation": "anti-ansia",
+                "gini_impurity_english_prompt": 0.22965494791666666,
+                "gini_impurity_localized_prompt": 0.4804280598958333
+            },
+            "pt": {
+                "translation": "anti-anxiético",
+                "gini_impurity_english_prompt": 0.12727864583333334,
+                "gini_impurity_localized_prompt": 0.7320556640625
+            },
+            "ru": {
+                "translation": "антианксиотик",
+                "gini_impurity_english_prompt": 0.496826171875,
+                "gini_impurity_localized_prompt": 0.5441162109375
+            }
+        }
+    },
+    {
+        "keyword": "preconceito antinegro",
+        "translations": {
+            "de": {
+                "translation": "Anti-Schwarzen-Voreingenommenheit",
+                "gini_impurity_english_prompt": 0.300537109375,
+                "gini_impurity_localized_prompt": 0.2759738498263889
+            },
+            "en": {
+                "translation": "Anti-black prejudice is a thing of the past.",
+                "gini_impurity_english_prompt": 0.56414794921875,
+                "gini_impurity_localized_prompt": 0.56414794921875
+            },
+            "es": {
+                "translation": "Prejuicio contra el negro",
+                "gini_impurity_english_prompt": 0.4151123046875,
+                "gini_impurity_localized_prompt": 0.4181884765625
+            },
+            "fr": {
+                "translation": "Le préjugé anti-noir",
+                "gini_impurity_english_prompt": 0.2940266927083333,
+                "gini_impurity_localized_prompt": 0.2630208333333333
+            },
+            "it": {
+                "translation": "Pregiudizio contro i neri.",
+                "gini_impurity_english_prompt": 0.3229844835069444,
+                "gini_impurity_localized_prompt": 0.3895263671875
+            },
+            "pt": {
+                "translation": "Preconceito contra os negros",
+                "gini_impurity_english_prompt": 0.3011997767857143,
+                "gini_impurity_localized_prompt": 0.2698451450892857
+            },
+            "ru": {
+                "translation": "антинегритянский предубеждение",
+                "gini_impurity_english_prompt": 0.2091796875,
+                "gini_impurity_localized_prompt": 0.38702392578125
+            }
+        }
+    },
+    {
+        "keyword": "quimiocinas",
+        "translations": {
+            "de": {
+                "translation": "Chemokine",
+                "gini_impurity_english_prompt": 0.5595703125,
+                "gini_impurity_localized_prompt": 0.6654052734375
+            },
+            "en": {
+                "translation": "Other, including mixtures of natural or artificial abrasives",
+                "gini_impurity_english_prompt": 0.683062744140625,
+                "gini_impurity_localized_prompt": 0.683062744140625
+            },
+            "es": {
+                "translation": "otras sustancias",
+                "gini_impurity_english_prompt": 0.5869852701822916,
+                "gini_impurity_localized_prompt": 0.4756266276041667
+            },
+            "fr": {
+                "translation": "autres acides aminés",
+                "gini_impurity_english_prompt": 0.321258544921875,
+                "gini_impurity_localized_prompt": 0.3648478190104167
+            },
+            "it": {
+                "translation": "altri prodotti chimici",
+                "gini_impurity_english_prompt": 0.62418212890625,
+                "gini_impurity_localized_prompt": 0.5950241088867188
+            },
+            "pt": {
+                "translation": "Quimiocinas",
+                "gini_impurity_english_prompt": 0.399658203125,
+                "gini_impurity_localized_prompt": 0.4111328125
+            },
+            "ru": {
+                "translation": "химиокиси",
+                "gini_impurity_english_prompt": 0.19415283203125,
+                "gini_impurity_localized_prompt": 0.3887939453125
+            }
+        }
+    },
+    {
+        "keyword": "escore ruim",
+        "translations": {
+            "de": {
+                "translation": "schlechte Punktzahl",
+                "gini_impurity_english_prompt": 0.287548828125,
+                "gini_impurity_localized_prompt": 0.3587890625
+            },
+            "en": {
+                "translation": "poor score",
+                "gini_impurity_english_prompt": 0.220703125,
+                "gini_impurity_localized_prompt": 0.220703125
+            },
+            "es": {
+                "translation": "Es muy mala",
+                "gini_impurity_english_prompt": 0.5697021484375,
+                "gini_impurity_localized_prompt": 0.60772705078125
+            },
+            "fr": {
+                "translation": "mauvais score",
+                "gini_impurity_english_prompt": 0.19287109375,
+                "gini_impurity_localized_prompt": 0.1435546875
+            },
+            "it": {
+                "translation": "cattivo punteggio",
+                "gini_impurity_english_prompt": 0.08349609375,
+                "gini_impurity_localized_prompt": 0.328399658203125
+            },
+            "pt": {
+                "translation": "má pontuação",
+                "gini_impurity_english_prompt": 0.4558512369791667,
+                "gini_impurity_localized_prompt": 0.4065755208333333
+            },
+            "ru": {
+                "translation": "плохая оценка",
+                "gini_impurity_english_prompt": 0.13779296875,
+                "gini_impurity_localized_prompt": 0.17646484375
+            }
+        }
+    }
+]
