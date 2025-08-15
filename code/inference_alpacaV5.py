@@ -15,7 +15,7 @@ src = args.src
 dst = args.dst
 inference_proc = args.inf_proc
 cuda = args.cuda
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 if cuda is not None:
     os.environ["CUDA_VISIBLE_DEVICES"] = cuda
@@ -86,14 +86,14 @@ alpaca_prompt = """Below is an instruction that describes a task, paired with an
 
 
 
-original_file_path = f"/home/mshahidul/perplexity_paper/data/extract_keywords_gpt4o_mini/{src}2{dst}_{src}_{dst}.json"
+original_file_path = f"/home//perplexity_paper/data/extract_keywords_gpt4o_mini/{src}2{dst}_{src}_{dst}.json"
 if not os.path.exists(original_file_path):
     print(f"File not found: {original_file_path}")
     exit(1)
 with open(original_file_path, "r", encoding="utf-8") as f:
     original_file = json.load(f)
 
-save_path = f"/home/mshahidul/perplexity_paper/model_results_wf/trial_1/{top_k}/{mn}"
+save_path = f"/home//perplexity_paper/model_results_wf/trial_1/{top_k}/{mn}"
 os.makedirs(save_path, exist_ok=True)
 save_path = f"{save_path}/{src}2{dst}_{txt}_{top_k}_alpaca.json"
 if os.path.exists(f"{save_path}"):

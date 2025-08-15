@@ -1,6 +1,6 @@
 ###########################
 import sys,os
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 _gpu_selection_()
 ############################
@@ -22,7 +22,7 @@ args = parser.parse_args()
 lang = args.lang
 shard = args.shard
 
-file_path = f"/home/mshahidul/perplexity_paper/new_pt_res/{lang}_keywords_translations.json"
+file_path = f"/home//perplexity_paper/new_pt_res/{lang}_keywords_translations.json"
 print(f"Processing file: {file_path}")
 file_name = os.path.basename(file_path).split(".")[0]
 with open(file_path, "r") as f:
@@ -72,7 +72,7 @@ def equivalence_check(phrase1, phrase2):
         max_new_tokens = 32, temperature = 0.2, top_p = 0.9, top_k = 32
     )
     return tokenizer.batch_decode(outputs)[0]
-temp_folder = f"/home/mshahidul/perplexity_paper/new_pt_res"
+temp_folder = f"/home//perplexity_paper/new_pt_res"
 os.makedirs(temp_folder, exist_ok=True)
 save_path = f"{temp_folder}/{file_name.replace('_keywords_translations.json', '')}_equivalence_check_shard_{shard}.json"
 

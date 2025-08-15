@@ -1,7 +1,7 @@
 import sys
 import os
 from turtle import st
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 import argparse
 parser = argparse.ArgumentParser(description="Evaluate translation results and compute metrics.")
@@ -117,7 +117,7 @@ def result_func(results_file_path, hyp="hypothesis_text"):
 def check_all_files_in_path(path):
     results = []
     threshold = path.split("/")[-1]
-    output_file = os.path.join("/home/mshahidul/perplexity_paper/results/score", f"results_summary_{threshold}.json")
+    output_file = os.path.join("/home//perplexity_paper/results/score", f"results_summary_{threshold}.json")
     import tqdm
     for root, dirs, files in tqdm.tqdm(os.walk(path), desc="Processing files"):
         for file in files:

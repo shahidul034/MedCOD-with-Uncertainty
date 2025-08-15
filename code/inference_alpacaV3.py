@@ -14,7 +14,7 @@ src = args.src
 dst = args.dst
 inference_proc = args.inf_proc
 cuda = args.cuda
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 if cuda is not None:
     os.environ["CUDA_VISIBLE_DEVICES"] = cuda
@@ -95,8 +95,8 @@ FastLanguageModel.for_inference(model)
 generate_chain_of_dict = __import__('cod_perplex').generate_chain_of_dictV2
 original_file = generate_chain_of_dict(src, dst, BOTTOM_K=BOTTOM_K)
 
-# Load the original file /home/mshahidul/perplexity_paper/data/cod_confidence ## de2en_de_en_COD.json
-# original_file_path = f"/home/mshahidul/perplexity_paper/data/cod_confidence/{src}2{dst}_{src}_{dst}_COD.json"
+# Load the original file /home//perplexity_paper/data/cod_confidence ## de2en_de_en_COD.json
+# original_file_path = f"/home//perplexity_paper/data/cod_confidence/{src}2{dst}_{src}_{dst}_COD.json"
 # if not os.path.exists(original_file_path):
 #     print(f"File not found: {original_file_path}")
 #     exit(1)
@@ -152,7 +152,7 @@ def inference(ques, context, direct, src_lang, dst_lang):
     response = ans[0][start_index:end_index].strip()
     return response.split("\n\n")[0].replace("<|im_end|>", "").strip()
 
-save_path = f"/home/mshahidul/perplexity_paper/model_results/trial_1/{BOTTOM_K}"
+save_path = f"/home//perplexity_paper/model_results/trial_1/{BOTTOM_K}"
 os.makedirs(save_path, exist_ok=True)
 save_path = f"{save_path}/{src}2{dst}_{txt}_{BOTTOM_K}_alpaca.json"
 if os.path.exists(f"{save_path}"):
@@ -230,9 +230,9 @@ else:
     src_lang = parts.split("2")[0]
     tgt_lang = parts.split("2")[1]
 
-    ind_score_save = "/home/mshahidul/perplexity_paper/resultsV2/ind_score/"
+    ind_score_save = "/home//perplexity_paper/resultsV2/ind_score/"
     ind_score_save = os.path.join(ind_score_save, filename.replace(".json", "_with_metrics.json"))
-    avg_score_save="/home/mshahidul/perplexity_paper/resultsV2/score"
+    avg_score_save="/home//perplexity_paper/resultsV2/score"
     with open(save_path, 'r', encoding='utf-8') as f:
         data = json.load(f)
 
@@ -274,9 +274,9 @@ else:
         # "timestamp": str(datetime.datetime.now())
     }
     if args.finetune == "T":
-        summary_file = os.path.join("/home/mshahidul/perplexity_paper/resultsV2", f"all_bleu_chrf++_summaries(with_context_with_finetune).json")
+        summary_file = os.path.join("/home//perplexity_paper/resultsV2", f"all_bleu_chrf++_summaries(with_context_with_finetune).json")
     else:
-        summary_file = os.path.join("/home/mshahidul/perplexity_paper/resultsV2", f"all_bleu_chrf++_summaries(with_context_without_finetune).json")
+        summary_file = os.path.join("/home//perplexity_paper/resultsV2", f"all_bleu_chrf++_summaries(with_context_without_finetune).json")
     
 
     # Load existing summaries

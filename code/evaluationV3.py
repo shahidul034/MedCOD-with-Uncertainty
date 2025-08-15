@@ -1,7 +1,7 @@
 import sys
 import os
 from turtle import st
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 import argparse
 parser = argparse.ArgumentParser(description="Evaluate translation results and compute metrics.")
@@ -128,7 +128,7 @@ def check_all_files_in_path(path):
                 result = result_func(file_path)
                 results.append(result)
     top_k= results[0]['top_k']           
-    output_path="/home/mshahidul/perplexity_paper/scoreV1/score_f_Qwen2.5-14B"
+    output_path="/home//perplexity_paper/scoreV1/score_f_Qwen2.5-14B"
     os.makedirs(output_path, exist_ok=True)
     output_file = os.path.join(output_path, f"results_summary_{top_k}.json")
     with open(output_file, 'w', encoding='utf-8') as f:

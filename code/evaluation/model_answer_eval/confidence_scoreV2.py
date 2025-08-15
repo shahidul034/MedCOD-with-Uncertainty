@@ -1,5 +1,5 @@
 import sys, os
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 _gpu_selection_()
 
@@ -79,8 +79,8 @@ def main():
     lang_map = {"de": "German", "en": "English", "es": "Spanish", "fr": "French", "it": "Italian", "pt": "Portuguese", "ru": "Russian"}
 
     # Paths
-    input_path = f"/home/mshahidul/perplexity_paper/data/after_equiV2_back_trans/{lang_code}_keywords_after_equi_check.json"
-    output_dir = f"/home/mshahidul/perplexity_paper/results/KL_resultsV2"
+    input_path = f"/home//perplexity_paper/data/after_equiV2_back_trans/{lang_code}_keywords_after_equi_check.json"
+    output_dir = f"/home//perplexity_paper/results/KL_resultsV2"
     # os.makedirs(output_dir, exist_ok=True)
     save_path = f"{output_dir}/{lang_code}_results.json"
 

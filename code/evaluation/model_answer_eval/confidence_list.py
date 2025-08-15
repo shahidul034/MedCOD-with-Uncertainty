@@ -1,6 +1,6 @@
 import sys
 import os
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 _gpu_selection_()
 

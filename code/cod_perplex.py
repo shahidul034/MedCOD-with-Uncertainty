@@ -20,12 +20,12 @@ def perplexities(file_path,threshold=0.5):
 import json
 import os
 def generate_chain_of_dict(src,dst,threshold):
-    path=f"/home/mshahidul/perplexity_paper/data/extract_keywords_gpt4o_mini/{src}2{dst}_{src}_{dst}.json"
+    path=f"/home/perplexity_paper/data/extract_keywords_gpt4o_mini/{src}2{dst}_{src}_{dst}.json"
     with open(path, "r", encoding="utf-8") as f_en:
         data = json.load(f_en)
     print(f"Loaded {len(data)} records.")
     
-    keywords_json=perplexities(f"/home/mshahidul/perplexity_paper/data/perplexity_results_only_key/{src}_perplexity_results.json",threshold=threshold)
+    keywords_json=perplexities(f"/home//perplexity_paper/data/perplexity_results_only_key/{src}_perplexity_results.json",threshold=threshold)
     print(f"Loaded {len(keywords_json)} records from the {src} perplexity keywords file.")
 
     def get_translations(keyword):
@@ -60,7 +60,7 @@ def generate_chain_of_dict(src,dst,threshold):
     return full_results
 
 def get_least_confident_translations(keyword, lang_code, BOTTOM_K=3):
-    JSON_PATH = f"/home/mshahidul/perplexity_paper/results/KL_results/all_keywords/{lang_code}/{lang_code}_merged_results.json"
+    JSON_PATH = f"/home//perplexity_paper/results/KL_results/all_keywords/{lang_code}/{lang_code}_merged_results.json"
     with open(JSON_PATH, "r", encoding="utf-8") as f:
         data = json.load(f)
     
@@ -77,7 +77,7 @@ def get_least_confident_translations(keyword, lang_code, BOTTOM_K=3):
 
 
 def generate_chain_of_dictV2(src,dst,BOTTOM_K=3):
-    path=f"/home/mshahidul/perplexity_paper/data/extract_keywords_gpt4o_mini/{src}2{dst}_{src}_{dst}.json"
+    path=f"/home//perplexity_paper/data/extract_keywords_gpt4o_mini/{src}2{dst}_{src}_{dst}.json"
     with open(path, "r", encoding="utf-8") as f_en:
         data = json.load(f_en)
     print(f"Loaded {len(data)} records.")

@@ -1,5 +1,5 @@
 # import sys,os
-# sys.path.append(os.path.abspath('/home/mshahidul/'))
+# sys.path.append(os.path.abspath('/home//'))
 # from gpu_selection import _gpu_selection_
 # empty_gpu = _gpu_selection_()
 
@@ -44,7 +44,7 @@ elif src_lang=='it':
 elif src_lang=='ru':
     src = "rus_Cyrl"
 
-path=f"/home/mshahidul/perplexity_paper/new_pt_res/{src_lang}_keywords.json"
+path=f"/home//perplexity_paper/new_pt_res/{src_lang}_keywords.json"
 with open(path, "r") as f:
     data = json.load(f)
 print("" + "="*50)
@@ -76,7 +76,7 @@ def translate_different_languages(text,src):
     return results
 
 file_name = path.split("/")[-1]
-output_file = f"/home/mshahidul/perplexity_paper/new_pt_res/{file_name.replace('.json', '_translations.json')}"
+output_file = f"/home//perplexity_paper/new_pt_res/{file_name.replace('.json', '_translations.json')}"
 if os.path.exists(output_file):
     with open(output_file, "r") as f:
         all_keywords_translations = json.load(f)

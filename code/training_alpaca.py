@@ -2,7 +2,7 @@ import sys
 import os
 import json
 import argparse
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 parser = argparse.ArgumentParser(description="Training...")
 parser.add_argument("--model_name", type=str, help="model name")
@@ -30,7 +30,7 @@ lang_convert={
 model_name = args.model_name
 mn=model_name.split("/")[1]
 lang_pair = "_".join(sorted([args.src, args.dst]))
-with open(f"/home/mshahidul/wmt_project/training_dataV2/{lang_pair}.json") as f:
+with open(f"/home//wmt_project/training_dataV2/{lang_pair}.json") as f:
     data = json.load(f)
 print("*"*50)
 print(f"Model Name: {model_name}")
@@ -124,7 +124,7 @@ trainer = SFTTrainer(
     ),
 )
 trainer_stats = trainer.train()
-# save_folder= f"/home/mshahidul/project2/models/{mn}_{args.src}-{args.dst}_alpaca"
+# save_folder= f"/home//project2/models/{mn}_{args.src}-{args.dst}_alpaca"
 # model.save_pretrained(save_folder)  
 # tokenizer.save_pretrained(save_folder)
 # push in huggingface and my username is shahidul034

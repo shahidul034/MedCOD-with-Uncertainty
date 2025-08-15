@@ -1,6 +1,6 @@
 import os
 import sys
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 _gpu_selection_
 import tqdm
@@ -71,7 +71,7 @@ def translate_keywords(path):
             "translated_keywords": all_keywords_translated
         })
     # Save the output data to a JSON file
-    output_file = f"/home/mshahidul/perplexity_paper/new_pt_res/translated_keywords_{org}_{tran_lang}.json"
+    output_file = f"/home//perplexity_paper/new_pt_res/translated_keywords_{org}_{tran_lang}.json"
     with open(output_file, "w") as f:
         json.dump(output_data, f, indent=4)
     print(f"Translated keywords saved to {output_file}")

@@ -1,6 +1,6 @@
 import sys
 import os
-sys.path.append(os.path.abspath('/home/mshahidul/'))
+sys.path.append(os.path.abspath('/home//'))
 from gpu_selection import _gpu_selection_
 _gpu_selection_()
 
@@ -101,7 +101,7 @@ def result_func(results_file_path, src="english", dst="spanish", hyp="translated
 
 # Run for your specific file
 result_func(
-    "/home/mshahidul/wmt_project/paper_review_info/raw_file/Qwen2.5-14B-Instruct_without_finetune_synonyms_gpt4o_diff_lang_alpaca_medline.json",
+    "/home//wmt_project/paper_review_info/raw_file/Qwen2.5-14B-Instruct_without_finetune_synonyms_gpt4o_diff_lang_alpaca_medline.json",
     src="original_english",
     dst="original_spanish",
     hyp="translated_spanish"

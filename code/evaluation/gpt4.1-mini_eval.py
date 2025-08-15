@@ -42,7 +42,7 @@ def generate_main_prompt(source_language, target_language, source_text, llm_tran
 
 from openai import OpenAI  # Assuming OpenAI API is set up
 import json
-client = OpenAI(api_key=json.load(open('/home/mshahidul/api.json', 'r'))['openai_api_key'])
+client = OpenAI(api_key=json.load(open('/home//api.json', 'r'))['openai_api_key'])
 
 def evaluation(prompt,main_prompt):
     response = client.chat.completions.create(
@@ -56,7 +56,7 @@ def evaluation(prompt,main_prompt):
     return ans
 
 
-with open('/home/mshahidul/perplexity_paper/code/evaluation/prompts.json', 'r', encoding='utf-8') as f:
+with open('/home//perplexity_paper/code/evaluation/prompts.json', 'r', encoding='utf-8') as f:
     prompts = json.load(f)
 
 lang_convert = {
@@ -68,7 +68,7 @@ lang_convert = {
     "pt": "Portuguese",
     "ru": "Russian"
 }
-save_path=f"/home/mshahidul/perplexity_paper/evaluation_results/gpt41-mini/{model_name}/{top_k}"
+save_path=f"/home//perplexity_paper/evaluation_results/gpt41-mini/{model_name}/{top_k}"
 os.makedirs(save_path, exist_ok=True)
 save_file=os.path.join(save_path, f"{src}2{dst}_top_{top_k}_{finetune}.json")
 if os.path.exists(save_file):

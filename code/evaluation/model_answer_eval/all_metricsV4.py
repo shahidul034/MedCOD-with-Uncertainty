@@ -1,5 +1,5 @@
 import sys, os
-# sys.path.append(os.path.abspath('/home/mshahidul/'))
+# sys.path.append(os.path.abspath('/home//'))
 # from gpu_selection import _gpu_selection_
 # # _gpu_selection_()
 
@@ -309,8 +309,8 @@ def main():
     print("="*70)
     print(f"Processing language: {lang_code} || with model: {model_name}")
     print("="*70)
-    input_path = f"/home/mshahidul/perplexity_paper/data/after_equiV2_back_trans/{lang_code}_keywords_after_equi_check.json"
-    output_dir = f"/home/mshahidul/perplexity_paper/resultsV3/results_all_{mn}"
+    input_path = f"/home//perplexity_paper/data/after_equiV2_back_trans/{lang_code}_keywords_after_equi_check.json"
+    output_dir = f"/home//perplexity_paper/resultsV3/results_all_{mn}"
     save_path = f"{output_dir}/{lang_code}.json"
 
     os.makedirs(output_dir, exist_ok=True)

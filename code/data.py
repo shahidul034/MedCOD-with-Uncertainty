@@ -31,6 +31,6 @@ df_json = pd.DataFrame([
 ])
 
 # Save to Parquet
-df.to_parquet("/home/mshahidul/perplexity_paper/results/input.parquet", engine="pyarrow", index=False)
+df.to_parquet("/home//perplexity_paper/results/input.parquet", engine="pyarrow", index=False)
 # Or for JSON-encoded output:
 # df_json.to_parquet("input.parquet", engine="pyarrow", index=False)

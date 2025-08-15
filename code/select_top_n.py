@@ -17,7 +17,7 @@ def get_uncertain_keyword_chainsV2(src, dst, keywords, top_k, mn, metrics_to_use
 
 
     # === Load score data ===
-    with open(f"/home/mshahidul/perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
+    with open(f"/home//perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
         keyword_scores_list = json.load(f)
     # with open(doc_path, 'r') as f:
     #     documents = json.load(f)
@@ -136,7 +136,7 @@ def get_uncertain_keyword_chainsV2(src, dst, keywords, top_k, mn, metrics_to_use
 
 def get_uncertain_keyword_chainsV1(src, dst, keywords, top_k, mn):
     # === Load score data ===
-    with open(f"/home/mshahidul/perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
+    with open(f"/home//perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
         keyword_scores_list = json.load(f)
     # with open(doc_path, 'r') as f:
     #     documents = json.load(f)
@@ -257,7 +257,7 @@ def get_uncertain_keyword_chainsV1(src, dst, keywords, top_k, mn):
 # ======================================================== old one
 def get_uncertain_keyword_chains2(src, dst, keywords, top_k, mn):
     # === Load score data ===
-    with open(f"/home/mshahidul/perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
+    with open(f"/home//perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
         keyword_scores_list = json.load(f)
     # with open(doc_path, 'r') as f:
     #     documents = json.load(f)
@@ -363,7 +363,7 @@ def get_uncertain_keyword_chains2(src, dst, keywords, top_k, mn):
 # ================================================= old one
 def get_uncertain_keyword_chains2(src, dst, keywords, top_k, mn):
     # === Load score data ===
-    with open(f"/home/mshahidul/perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
+    with open(f"/home//perplexity_paper/resultsV3/results_all_{mn}/{src}.json", 'r') as f:
         keyword_scores_list = json.load(f)
     # with open(doc_path, 'r') as f:
     #     documents = json.load(f)
